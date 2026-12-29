@@ -25,7 +25,7 @@ I build mobile and web apps from zero to one: Flutter apps with **100k+ download
       <a href="https://apps.apple.com/us/app/rent-your-bag/id6477957436"><img src="./assets/ryb.png" alt="RYB: Rent Your Bag screenshot" width="200" /></a><br /><br />
       <b>RYB: Rent Your Bag</b><br />
       Rental marketplace with chat, search and payments. I built the frontend and backend.<br />
-      <sub>Flutter · Firebase · Node.js · Stripe Connect</sub><br /><a href="https://apps.apple.com/us/app/rent-your-bag/id6477957436">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.ryb.rentyourbag">Google Play</a>
+      <sub>Flutter · Firebase · Node.js · Stripe Connect</sub><br /><a href="https://apps.apple.com/us/app/rent-your-bag/id6477957436">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.ryb.rentyourbag">Google Play</a> · <a href="https://rentyourbag.com">Website</a>
     </td>
     <td align="center" valign="top" width="33%">
       <a href="https://apps.apple.com/us/app/kedus-bible/id1501044432"><img src="./assets/kedus.png" alt="Kedus Bible screenshot" width="200" /></a><br /><br />
