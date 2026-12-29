@@ -1,16 +1,116 @@
-[![MasterHead](https://inst.eecs.berkeley.edu/~ee290-2/sp20/assets/image/ai-circuit2-sm.jpg)](https://sites.google.com/view/yonas-tadesse/home)
-<h1 align="center">Hi 👋, I'm Yonas Tadesse</h1>
-<h3 align="center">A Passionate Product Engineer, Mobile and Web Developer</h3>
+<a href="https://theyonas.com"><img src="./assets/banner.svg" alt="Yonas Tadesse, Product Engineer, Mobile and Web Developer" width="100%" /></a>
 
-- 📫 Email: **yonaztad@gmail.com**
-
-- ⚡ Fun fact **I can write and eat using both hands.**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/yonastad" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="yonas tad" height="30" width="40" /></a>
-<a href="https://medium.com/@yonastad" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@yonastad" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://theyonas.com"><img src="https://img.shields.io/badge/Portfolio-0f766e?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/yonastad/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:contact@theyonas.com"><img src="https://img.shields.io/badge/Email-334155?style=for-the-badge" alt="Email" /></a>
+  <a href="https://medium.com/@yonastad"><img src="https://img.shields.io/badge/Medium-12100e?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kafka.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="kafka" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
+## Hi, I'm Yonas 👋
+
+I build mobile and web apps from zero to one: Flutter apps with **100k+ downloads**, Next.js SaaS products, and everything between idea and production. I also do the product side: roadmaps, PRDs, and shipping with teams.
+
+- 💼 Product Engineer at **Fórmula Adequada, Lda**
+
+- 🌐 See my work at **[theyonas.com](https://theyonas.com)**
+- 📫 Reach me at **[contact@theyonas.com](mailto:contact@theyonas.com)**
+- ⚡ Fun fact: I can write and eat using both hands
+
+## Featured projects
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <a href="https://apps.apple.com/us/app/rent-your-bag/id6477957436"><img src="./assets/ryb.png" alt="RYB: Rent Your Bag screenshot" width="200" /></a><br /><br />
+      <b>RYB: Rent Your Bag</b><br />
+      Rental marketplace with chat, search and payments. I built the frontend and backend.<br />
+      <sub>Flutter · Firebase · Node.js · Stripe Connect</sub><br /><a href="https://apps.apple.com/us/app/rent-your-bag/id6477957436">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.ryb.rentyourbag">Google Play</a>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://apps.apple.com/us/app/kedus-bible/id1501044432"><img src="./assets/kedus.png" alt="Kedus Bible screenshot" width="200" /></a><br /><br />
+      <b>Kedus Bible</b><br />
+      Offline-first, multi-language Bible app with 100k+ downloads. I architected the 2.0 rewrite.<br />
+      <sub>Flutter · Riverpod · Firebase · Node.js</sub><br /><a href="https://apps.apple.com/us/app/kedus-bible/id1501044432">App Store</a> · <a href="https://play.google.com/store/search?q=kedus%20bible&amp;c=apps">Google Play</a>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://apps.apple.com/us/app/edily/id1575817825"><img src="./assets/edily.png" alt="Edily screenshot" width="200" /></a><br /><br />
+      <b>Edily</b><br />
+      Short-video social learning app with groups and chat. MVP built zero to one.<br />
+      <sub>Flutter · AWS Amplify · GetStream · Node.js</sub><br /><a href="https://apps.apple.com/us/app/edily/id1575817825">App Store</a> · <a href="https://edily.io/">Website</a>
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <a href="https://scriptureark.com"><img src="./assets/scriptureark.png" alt="ScriptureArk screenshot" width="400" /></a><br /><br />
+      <b>ScriptureArk</b><br />
+      AI-powered research tool for Bible study. Built zero to one.<br />
+      <sub>Next.js · Prisma · PostgreSQL · OpenAI API</sub><br /><a href="https://scriptureark.com">Website</a>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <img src="./assets/commo.png" alt="COMMO screenshot" width="400" /><br /><br />
+      <b>COMMO</b><br />
+      SaaS for building brand-customized chatbots. I built the frontend.<br />
+      <sub>Next.js · Prisma · PostgreSQL · OpenAI API</sub>
+    </td>
+  </tr>
+</table>
+
+Also: **Brewsy**, a wine brewing community app ([App Store](https://apps.apple.com/us/app/brewsy/id1577125379) · [Google Play](https://play.google.com/store/apps/details?id=com.brewsy_app)).
+
+**[See all projects →](https://theyonas.com/#projects)**
+
+## Tools I work with
+
+**Mobile & web**
+
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dart/dart-original.svg" alt="Dart" title="Dart" width="36" height="36" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" alt="Flutter" title="Flutter" width="36" height="36" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" title="React" width="36" height="36" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" title="Next.js" width="36" height="36" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="Redux" title="Redux" width="36" height="36" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" width="36" height="36" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="36" height="36" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" title="HTML5" width="36" height="36" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" title="CSS3" width="36" height="36" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" title="Tailwind CSS" width="36" height="36" />&nbsp;
+</p>
+
+**Backend & tooling**
+
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" title="Node.js" width="36" height="36" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" title="Java" width="36" height="36" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++" width="36" height="36" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-original.svg" alt="Firebase" title="Firebase" width="36" height="36" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="36" height="36" />&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/prisma-dark.svg" /><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prisma/prisma-original.svg" alt="Prisma" title="Prisma" width="36" height="36" /></picture>&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" width="36" height="36" />&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/apachekafka-dark.svg" /><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apachekafka/apachekafka-original.svg" alt="Kafka" title="Kafka" width="36" height="36" /></picture>&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="36" height="36" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="36" height="36" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" title="Git" width="36" height="36" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" alt="Postman" title="Postman" width="36" height="36" />&nbsp;
+</p>
+
+**Data & machine learning**
+
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="36" height="36" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" title="PyTorch" width="36" height="36" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" title="TensorFlow" width="36" height="36" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" title="scikit-learn" width="36" height="36" />&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pandas-dark.svg" /><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="pandas" title="pandas" width="36" height="36" /></picture>&nbsp;
+</p>
+
+**Design**
+
+<p>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="Figma" title="Figma" width="36" height="36" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/illustrator/illustrator-plain.svg" alt="Illustrator" title="Illustrator" width="36" height="36" />&nbsp;
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/xd/xd-original.svg" alt="Adobe XD" title="Adobe XD" width="36" height="36" />&nbsp;
+</p>
