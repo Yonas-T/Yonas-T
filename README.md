@@ -15,7 +15,6 @@ I build mobile and web apps from zero to one: Flutter apps with **100k+ download
 
 - 🌐 See my work at **[theyonas.com](https://theyonas.com)**
 - 📫 Reach me at **[contact@theyonas.com](mailto:contact@theyonas.com)**
-- ⚡ Fun fact: I can write and eat using both hands
 
 ## Featured projects
 
