@@ -21,7 +21,7 @@ I build mobile and web apps from zero to one: Flutter apps with **100k+ download
 <table>
   <tr>
     <td align="center" valign="top" width="33%">
-      <a href="https://apps.apple.com/us/app/rent-your-bag/id6477957436"><img src="./assets/ryb.png" alt="RYB: Rent Your Bag screenshot" width="200" /></a><br /><br />
+      <a href="https://apps.apple.com/us/app/rent-your-bag/id6477957436"><img src="./assets/ryb.jpg" alt="RYB: Rent Your Bag screenshot" width="200" /></a><br /><br />
       <b>RYB: Rent Your Bag</b><br />
       Rental marketplace with chat, search and payments. I built the frontend and backend.<br />
       <sub>Flutter · Firebase · Node.js · Stripe Connect</sub><br /><a href="https://apps.apple.com/us/app/rent-your-bag/id6477957436">App Store</a> · <a href="https://play.google.com/store/apps/details?id=com.ryb.rentyourbag">Google Play</a> · <a href="https://rentyourbag.com">Website</a>
@@ -44,10 +44,10 @@ I build mobile and web apps from zero to one: Flutter apps with **100k+ download
 <table>
   <tr>
     <td align="center" valign="top" width="50%">
-      <a href="https://scriptureark.com"><img src="./assets/scriptureark.png" alt="ScriptureArk screenshot" width="400" /></a><br /><br />
-      <b>ScriptureArk</b><br />
-      AI-powered research tool for Bible study. Built zero to one.<br />
-      <sub>Next.js · Prisma · PostgreSQL · OpenAI API</sub><br /><a href="https://scriptureark.com">Website</a>
+      <a href="https://rentyourbag.com"><img src="./assets/ryb-web.png" alt="Rent Your Bag website screenshot" width="400" /></a><br /><br />
+      <b>RYB Website</b><br />
+      Web version of Rent Your Bag, for renting designer bags.<br />
+      <sub>Next.js · Firebase</sub><br /><a href="https://rentyourbag.com">Website</a>
     </td>
     <td align="center" valign="top" width="50%">
       <img src="./assets/commo.png" alt="COMMO screenshot" width="400" /><br /><br />
