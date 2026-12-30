@@ -44,7 +44,7 @@ I build mobile and web apps from zero to one: Flutter apps with **100k+ download
 <table>
   <tr>
     <td align="center" valign="top" width="50%">
-      <a href="https://rentyourbag.com"><img src="./assets/ryb-web.png" alt="Rent Your Bag website screenshot" width="400" /></a><br /><br />
+      <a href="https://rentyourbag.com"><img src="./assets/ryb-web.jpg" alt="Rent Your Bag website screenshot" width="400" /></a><br /><br />
       <b>RYB Website</b><br />
       Web version of Rent Your Bag, for renting designer bags.<br />
       <sub>Next.js · Firebase</sub><br /><a href="https://rentyourbag.com">Website</a>
